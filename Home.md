@@ -12,5 +12,6 @@ Welcome to the use_bluesky wiki!
 
 ### list
 
+* USAXS: https://github.com/APS-USAXS (this instrument has moved to several beam lines)
 * 29-ID: https://github.com/APS-29ID-IEX
 * 32-ID-C: https://github.com/APS-32IDC-MIC
