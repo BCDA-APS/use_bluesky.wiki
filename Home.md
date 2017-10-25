@@ -15,3 +15,14 @@ Welcome to the use_bluesky wiki!
 * USAXS: https://github.com/APS-USAXS (this instrument has moved to several beam lines)
 * 29-ID: https://github.com/APS-29ID-IEX
 * 32-ID-C: https://github.com/APS-32IDC-MIC
+
+### NSLS-II beam line ipython configurations
+
+* https://github.com/NSLS-II-CHX/ipython_ophyd
+* https://github.com/NSLS-II-CSX/xf23id1_profiles
+* https://github.com/NSLS-II-CSX/ipython_ophyd
+* https://github.com/NSLS-II-ESM/profile_collection
+* https://github.com/NSLS-II-HXN/ipython_ophyd
+* https://github.com/NSLS-II-SIX/profile_collection
+* https://github.com/NSLS-II-SRX/ipython_ophyd
+* https://github.com/NSLS-II-XPD/ipython_ophyd
