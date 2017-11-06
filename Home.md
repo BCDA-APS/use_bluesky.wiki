@@ -5,7 +5,7 @@ Welcome to the use_bluesky wiki!
   Starting to use GitHub organizations to provide version control for beam line configurations.  
 
   ### Naming convention
-  * create a GithUB *organization* with a name like this : `APS-SSS-GGG` 
+  * create a GitHub *organization* with a name like this : `APS-SSS-GGG` 
     * `SSS` : sector, beam line, and station (such as `32IDC`)
     * `GGG` : operating group (such as `MIC` for the XSD/Microscopy group)
   * Within each organization, create a *repository* : `station-ipython`
