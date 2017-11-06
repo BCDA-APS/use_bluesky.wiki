@@ -22,6 +22,7 @@ Welcome to the use_bluesky wiki!
 * https://github.com/NSLS-II-CSX/xf23id1_profiles
 * https://github.com/NSLS-II-CSX/ipython_ophyd
 * https://github.com/NSLS-II-ESM/profile_collection
+* https://github.com/NSLS-II-FXI/ipython_ophyd
 * https://github.com/NSLS-II-HXN/ipython_ophyd
 * https://github.com/NSLS-II-SIX/profile_collection
 * https://github.com/NSLS-II-SRX/ipython_ophyd
