@@ -12,11 +12,15 @@ Welcome to the use_bluesky wiki!
     * `station` : station designation, such as `32idc`
     * `ipython` : the text `ipython`
 
-### list of organizations/repositories created
+### APS list
 
-* USAXS: https://github.com/APS-USAXS (this instrument has moved to several beam lines)
-* 29-ID: https://github.com/APS-29ID-IEX
-* 32-ID-C: https://github.com/APS-32IDC-MIC
+facility | mongodb host | URL for GitHub organization
+---- | ---- | ----
+bcda | otz | https://github.com/BCDA-APS/use_bluesky
+USAXS at 9-ID-C | tba | https://github.com/APS-USAXS (this instrument has moved to several beam lines)
+12-ID-B | eggplant| tba
+29-ID | tba | https://github.com/APS-29ID-IEX
+32-ID-C | tba | https://github.com/APS-32IDC-MIC
 
 ### NSLS-II beam line ipython configurations
 
