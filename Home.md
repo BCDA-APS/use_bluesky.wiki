@@ -16,12 +16,12 @@ Welcome to the use_bluesky wiki!
 
 facility | mongodb host | URL for GitHub organization
 ---- | ---- | ----
-bcda | otz | https://github.com/BCDA-APS/use_bluesky
+bcda | otz.aps.anl.gov | https://github.com/BCDA-APS/use_bluesky
 2-BM | *tba*| *tba*
 USAXS at 9-ID-C | *tba* | https://github.com/APS-USAXS (this instrument has moved to several beam lines)
-12-ID-B | eggplant| *tba*
-29-ID | *tba* | https://github.com/APS-29ID-IEX
-32-ID-C | *tba* | https://github.com/APS-32IDC-MIC
+12-ID-B | eggplant.xray.aps.anl.gov| *tba*
+29-ID | groggy.xray.aps.anl.gov | https://github.com/APS-29ID-IEX
+32-ID-C | 32idcws.xray.aps.anl.gov  | https://github.com/APS-32IDC-MIC
 
 ### NSLS-II beam line ipython configurations
 
