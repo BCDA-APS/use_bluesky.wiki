@@ -25,12 +25,14 @@ USAXS at 9-ID-C | *tba* | https://github.com/APS-USAXS (this instrument has move
 
 ### NSLS-II beam line ipython configurations
 
-* https://github.com/NSLS-II-CHX/ipython_ophyd
-* https://github.com/NSLS-II-CSX/xf23id1_profiles
-* https://github.com/NSLS-II-CSX/ipython_ophyd
-* https://github.com/NSLS-II-ESM/profile_collection
-* https://github.com/NSLS-II-FXI/ipython_ophyd
-* https://github.com/NSLS-II-HXN/ipython_ophyd
-* https://github.com/NSLS-II-SIX/profile_collection
-* https://github.com/NSLS-II-SRX/ipython_ophyd
-* https://github.com/NSLS-II-XPD/ipython_ophyd
+beamline | ipython repo | docs
+-------- | ------------ | ----
+CHX | https://github.com/NSLS-II-CHX/ipython_ophyd
+CSX | https://github.com/NSLS-II-CSX/xf23id1_profiles
+CSX | https://github.com/NSLS-II-CSX/ipython_ophyd
+ESM | https://github.com/NSLS-II-ESM/profile_collection
+FXI | https://github.com/NSLS-II-FXI/ipython_ophyd
+HXN | https://github.com/NSLS-II-HXN/ipython_ophyd
+SIX | https://github.com/NSLS-II-SIX/profile_collection
+SRX | https://github.com/NSLS-II-SRX/ipython_ophyd
+XPD| https://github.com/NSLS-II-XPD/ipython_ophyd | https://xpdacq.github.io
