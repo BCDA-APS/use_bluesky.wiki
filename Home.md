@@ -36,3 +36,8 @@ HXN | https://github.com/NSLS-II-HXN/ipython_ophyd
 SIX | https://github.com/NSLS-II-SIX/profile_collection
 SRX | https://github.com/NSLS-II-SRX/ipython_ophyd
 XPD| https://github.com/NSLS-II-XPD/ipython_ophyd | https://xpdacq.github.io
+
+### Other
+
+* PyDM (GUI from SLAC): [repository](https://github.com/slaclab/pydm), [docs](http://slaclab.github.io/pydm/index.html)
+  * install/update command: `pip install -U git+https://github.com/slaclab/pydm#egg=pydm`
