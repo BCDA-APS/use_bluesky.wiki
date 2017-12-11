@@ -14,10 +14,13 @@ Welcome to the use_bluesky wiki!
 
 ### APS list
 
+mongodb port: 27017
+
 facility | mongodb host | URL for GitHub organization
 ---- | ---- | ----
 bcda | otz.aps.anl.gov | https://github.com/BCDA-APS/use_bluesky
 2-BM | *tba*| *tba*
+3-ID | kr.xray.aps.anl.gov| *tba*
 USAXS at 9-ID-C | *tba* | https://github.com/APS-USAXS (this instrument has moved to several beam lines)
 12-ID-B | eggplant.xray.aps.anl.gov| *tba*
 29-ID | groggy.xray.aps.anl.gov | https://github.com/APS-29ID-IEX
