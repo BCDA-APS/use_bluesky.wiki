@@ -8,8 +8,8 @@ Welcome to the use_bluesky wiki!
   * create a GitHub *organization* with a name like this : `APS-SSS-GGG` 
     * `SSS` : sector, beam line, and station (such as `32IDC`)
     * `GGG` : operating group (such as `MIC` for the XSD/Microscopy group)
-  * Within each organization, create a *repository* : `station-ipython`
-    * `station` : station designation, such as `32idc`
+  * Within each organization, create a *repository* : `username-ipython`
+    * `username` : instrument account, such as `instruser`
     * `ipython` : the text `ipython`
 
 ### APS list
