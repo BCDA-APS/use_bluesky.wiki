@@ -19,10 +19,10 @@ mongodb port: 27017
 facility | mongodb host | URL for GitHub organization
 ---- | ---- | ----
 bcda | otz.aps.anl.gov | https://github.com/BCDA-APS/use_bluesky
-2-BM | arcturus.xray.aps.anl.gov| https://github.com/APS-2BM-MIC (*planned*)
-3-ID | kr.xray.aps.anl.gov| https://github.com/APS-3ID-NRIX (*planned*)
-USAXS at 9-ID-C | usaxsserver.xray.aps.anl.gov | https://github.com/APS-USAXS (*)
-12-ID-B | eggplant.xray.aps.anl.gov| https://github.com/APS-12IDB-GISAXS (*planned*)
+2-BM | arcturus.xray.aps.anl.gov | https://github.com/APS-2BM-MIC (*planned*)
+3-ID | kr.xray.aps.anl.gov (*tba*) | https://github.com/APS-3ID-NRIX (*planned*)
+USAXS at 9-ID-C | usaxsserver.xray.aps.anl.gov (*tba*) | https://github.com/APS-USAXS (*)
+12-ID-B | eggplant.xray.aps.anl.gov | https://github.com/APS-12IDB-GISAXS (*planned*)
 29-ID | groggy.xray.aps.anl.gov | https://github.com/APS-29ID-IEX
 32-ID-C | 32idcws.xray.aps.anl.gov  | https://github.com/APS-32IDC-MIC
 
