@@ -16,15 +16,15 @@ Welcome to the use_bluesky wiki!
 
 mongodb port: 27017
 
-facility | mongodb host | URL for GitHub organization
+facility | db host | URL for GitHub organization
 ---- | ---- | ----
-bcda | otz.aps.anl.gov | https://github.com/BCDA-APS/use_bluesky
-2-BM | arcturus.xray.aps.anl.gov | https://github.com/APS-2BM-MIC
-3-ID | kr.xray.aps.anl.gov (*tba*) | https://github.com/APS-3ID-NRIX
-USAXS at 9-ID-C | usaxsserver.xray.aps.anl.gov (*tba*) | https://github.com/APS-USAXS (*)
-12-ID-B | eggplant.xray.aps.anl.gov | https://github.com/APS-12IDB-GISAXS (*planned*)
-29-ID | groggy.xray.aps.anl.gov | https://github.com/APS-29ID-IEX
-32-ID-C | 32idcws.xray.aps.anl.gov  | https://github.com/APS-32IDC-MIC
+bcda | otz | https://github.com/BCDA-APS/use_bluesky
+2-BM | arcturus.xray | https://github.com/APS-2BM-MIC/user2bmb-ipython
+3-ID | (*tba*) kr.xray | https://github.com/APS-3ID-NRIX/s3ida-ipython
+USAXS at 9-ID-C | (*tba*) usaxsserver.xray | (*) https://github.com/APS-USAXS/usaxs-ipython
+12-ID-B | eggplant.xray | (*planned*) https://github.com/APS-12IDB-GISAXS/
+29-ID | groggy.xray | https://github.com/APS-29ID-IEX/29id-ipython
+32-ID-C | 32idcws.xray  | https://github.com/APS-32IDC-MIC/32idc-ipython
 
 * naming variant since this instrument has moved to several beam lines
 
