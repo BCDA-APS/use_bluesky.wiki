@@ -8,9 +8,9 @@ Welcome to the use_bluesky wiki!
   * create a GitHub *organization* with a name like this : `APS-SSS-GGG` 
     * `SSS` : sector, beam line, and station (such as `32IDC`)
     * `GGG` : operating group (such as `MIC` for the XSD/Microscopy group)
-  * Within each organization, create a *repository* : `username-ipython`
-    * `username` : instrument account, such as `instruser`
+  * Within each organization, create a *repository* : `ipython-username`
     * `ipython` : the text `ipython`
+    * `username` : instrument account, such as `instruser`
 
 ### APS list
 
@@ -19,12 +19,12 @@ mongodb port: 27017
 facility | db host | URL for GitHub organization
 ---- | ---- | ----
 bcda | otz | https://github.com/BCDA-APS/use_bluesky
-2-BM | arcturus.xray | https://github.com/APS-2BM-MIC/user2bmb-ipython
-3-ID | (*tba*) dy.xray | https://github.com/APS-3ID-IXN/s3blue-ipython
-USAXS at 9-ID-C | (*tba*) usaxsserver.xray | (*) https://github.com/APS-USAXS/usaxs-ipython
-12-ID-B | eggplant.xray | https://github.com/APS-12IDB-GISAXS/s12idb-ipython
-29-ID | groggy.xray | https://github.com/APS-29ID-IEX/29id-ipython
-32-ID-C | 32idcws.xray  | https://github.com/APS-32IDC-MIC/32idc-ipython
+2-BM | arcturus.xray | https://github.com/APS-2BM-MIC/ipython-user2bmb
+3-ID | (*tba*) dy.xray | https://github.com/APS-3ID-IXN/ipython-s3blue
+USAXS at 9-ID-C | (*tba*) usaxsserver.xray | (*) https://github.com/APS-USAXS/ipython-usaxs
+12-ID-B | eggplant.xray | https://github.com/APS-12IDB-GISAXS/ipython-s12idb
+29-ID | groggy.xray | https://github.com/APS-29ID-IEX/ipython-29id
+32-ID-C | 32idcws.xray  | https://github.com/APS-32IDC-MIC/ipython-32idc
 
 * naming variant since this instrument has moved to several beam lines
 
