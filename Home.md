@@ -20,8 +20,8 @@ facility | db host | URL for GitHub organization
 ---- | ---- | ----
 bcda | otz | https://github.com/BCDA-APS/use_bluesky
 2-BM | arcturus.xray | https://github.com/APS-2BM-MIC/ipython-user2bmb
-3-ID | (*tba*) dy.xray | https://github.com/APS-3ID-IXN/ipython-s3blue
-USAXS at 9-ID-C | (*tba*) usaxsserver.xray | (*) https://github.com/APS-USAXS/ipython-usaxs
+3-ID | dy.xray | https://github.com/APS-3ID-IXN/ipython-s3blue
+USAXS at 9-ID-C | usaxsserver.xray | (*) https://github.com/APS-USAXS/ipython-usaxs
 12-ID-B | eggplant.xray | https://github.com/APS-12IDB-GISAXS/ipython-s12idb
 29-ID | groggy.xray | https://github.com/APS-29ID-IEX/ipython-29id
 32-ID-C | 32idcws.xray  | https://github.com/APS-32IDC-MIC/ipython-32idc
