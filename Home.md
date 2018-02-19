@@ -38,6 +38,7 @@ CSX | https://github.com/NSLS-II-CSX/ipython_ophyd
 ESM | https://github.com/NSLS-II-ESM/profile_collection
 FXI | https://github.com/NSLS-II-FXI/ipython_ophyd
 HXN | https://github.com/NSLS-II-HXN/ipython_ophyd
+LIX | https://github.com/NSLS-II-LIX/profile_collection
 SIX | https://github.com/NSLS-II-SIX/profile_collection
 SRX | https://github.com/NSLS-II-SRX/ipython_ophyd
 XPD| https://github.com/NSLS-II-XPD/ipython_ophyd | https://xpdacq.github.io
