@@ -42,6 +42,7 @@ ISS | https://github.com/NSLS-II-ISS/profile_collection
 LIX | https://github.com/NSLS-II-LIX/profile_collection
 SIX | https://github.com/NSLS-II-SIX/profile_collection
 SRX | https://github.com/NSLS-II-SRX/ipython_ophyd
+TES | https://github.com/NSLS-II-TES/profile_collection
 XPD| https://github.com/NSLS-II-XPD/ipython_ophyd | https://xpdacq.github.io
 
 ### Other
