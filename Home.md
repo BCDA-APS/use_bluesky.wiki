@@ -2,7 +2,7 @@ Welcome to the use_bluesky wiki!
 
 ## Beam line GitHub organizations
 
-  Starting to use GitHub organizations to provide version control for beam line configurations.  
+  Use GitHub organizations to provide version control for beam line configurations.  
 
   ### Naming convention
   * create a GitHub *organization* with a name like this : `APS-SSS-GGG` 
