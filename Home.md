@@ -47,5 +47,7 @@ XPD| https://github.com/NSLS-II-XPD/ipython_ophyd | https://xpdacq.github.io
 
 ### Other
 
-* PyDM (GUI from SLAC): [repository](https://github.com/slaclab/pydm), [docs](http://slaclab.github.io/pydm/index.html)
+* PyDM (EPICS GUI from SLAC): [repository](https://github.com/slaclab/pydm), [docs](http://slaclab.github.io/pydm/index.html)
   * install/update command: `pip install -U git+https://github.com/slaclab/pydm#egg=pydm`
+* Typhon (Ophyd Device GUI from ALS): [repository](https://github.com/pcdshub/typhon), [docs](https://pcdshub.github.io/typhon/)
+  * install/update command: `conda install typhon -c pcds-tag -c conda-forge`
