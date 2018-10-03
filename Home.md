@@ -51,3 +51,4 @@ XPD| https://github.com/NSLS-II-XPD/ipython_ophyd | https://xpdacq.github.io
   * install/update command: `pip install -U git+https://github.com/slaclab/pydm#egg=pydm`
 * Typhon (Ophyd Device GUI from ALS): [repository](https://github.com/pcdshub/typhon), [docs](https://pcdshub.github.io/typhon/)
   * install/update command: `conda install typhon -c pcds-tag -c conda-forge`
+* PCDS (Photon Controls and Data Systems at SLAC): [repository](https://github.com/pcdshub), [docs](https://pcdshub.github.io/overview.html)
