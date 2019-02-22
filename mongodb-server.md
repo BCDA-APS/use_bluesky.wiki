@@ -1,6 +1,6 @@
 # first use
 
-This is a one-time setup for an instance of a mongodb server and collection.
+This is a one-time setup for an instance of a mongodb server and collection to fix this exception report: `RuntimeError: there is no version sentinel for the resource collection`
 
 Run this command **after** `db = databroker.Broker.named(the_yaml_file)`:
 
