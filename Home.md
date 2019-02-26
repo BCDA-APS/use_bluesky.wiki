@@ -19,6 +19,8 @@ mongodb port: 27017
 facility | db host | URL for GitHub organization
 ---- | ---- | ----
 bcda | otz | https://github.com/BCDA-APS/use_bluesky
+deposition lab | |
+1-BM | rutherford |
 2-BM | arcturus.xray | https://github.com/APS-2BM-MIC/ipython-user2bmb
 3-ID | dy.xray | https://github.com/APS-3ID-IXN/ipython-s3blue
 USAXS at 9-ID-C | usaxsserver.xray | (*) https://github.com/APS-USAXS/ipython-usaxs
