@@ -21,12 +21,16 @@ facility | db host | URL for GitHub organization
 bcda | otz | https://github.com/BCDA-APS/use_bluesky
 deposition lab | |
 1-BM | rutherford |
+1-ID |  |
 2-BM | arcturus.xray | https://github.com/APS-2BM-MIC/ipython-user2bmb
 3-ID | dy.xray | https://github.com/APS-3ID-IXN/ipython-s3blue
+6-ID |  |
+8-ID |  |
 USAXS at 9-ID-C | usaxsserver.xray | (*) https://github.com/APS-USAXS/ipython-usaxs
 12-ID-B | eggplant.xray | https://github.com/APS-12IDB-GISAXS/ipython-s12idb
 29-ID | groggy.xray | https://github.com/APS-29ID-IEX/ipython-29id
 32-ID-C | 32idcws.xray  | https://github.com/APS-32IDC-MIC/ipython-32idc
+34-ID-E |  |
 
 * naming variant since this instrument has moved to several beam lines
 
