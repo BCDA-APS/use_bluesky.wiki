@@ -30,7 +30,7 @@ USAXS at 9-ID-C | usaxsserver.xray | (*) https://github.com/APS-USAXS/ipython-us
 12-ID-B | eggplant.xray | https://github.com/APS-12IDB-GISAXS/ipython-s12idb
 29-ID | groggy.xray | https://github.com/APS-29ID-IEX/ipython-29id
 32-ID-C | 32idcws.xray  | https://github.com/APS-32IDC-MIC/ipython-32idc
-34-ID-E |  |
+34-ID-E | xmd34id.xray |
 
 * naming variant since this instrument has moved to several beam lines
 
