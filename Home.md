@@ -25,6 +25,7 @@ deposition lab | |
 2-BM | arcturus.xray | https://github.com/APS-2BM-MIC/ipython-user2bmb
 3-ID | dy.xray | https://github.com/APS-3ID-IXN/ipython-s3blue
 6-ID |  |
+HT-HEDM at 6-ID-D |  | (*) https://github.com/APS-HT-HEDM/ipython-ht-hedm
 8-ID |  |
 USAXS at 9-ID-C | usaxsserver.xray | (*) https://github.com/APS-USAXS/ipython-usaxs
 12-ID-B | eggplant.xray | https://github.com/APS-12IDB-GISAXS/ipython-s12idb
