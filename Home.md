@@ -24,7 +24,7 @@ deposition lab | |
 1-ID |  | https://github.com/APS-1ID-MPE/
 2-BM | arcturus.xray | https://github.com/APS-2BM-MIC/ipython-user2bmb
 3-ID | dy.xray | https://github.com/APS-3ID-IXN/ipython-s3blue
-6-BM-A |  | https://github.com/APS-6BM-MPE/
+6-BM-A |  | https://github.com/aps-6bm-mpe/ipython-s6bm
 6-ID |  |
 HT-HEDM at 6-ID-D |  | (*) https://github.com/APS-HT-HEDM/ipython-ht-hedm
 8-ID |  |
