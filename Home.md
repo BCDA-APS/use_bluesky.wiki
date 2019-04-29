@@ -21,7 +21,7 @@ facility | db host | URL for GitHub organization
 bcda | otz | https://github.com/BCDA-APS/use_bluesky
 deposition lab | |
 1-BM | rutherford |
-1-ID |  | https://github.com/APS-1ID-MPE/
+1-ID |  | https://github.com/APS-1ID-MPE/ipython-s1id
 2-BM | arcturus.xray | https://github.com/APS-2BM-MIC/ipython-user2bmb
 3-ID | dy.xray | https://github.com/APS-3ID-IXN/ipython-s3blue
 6-BM-A |  | https://github.com/aps-6bm-mpe/ipython-s6bm
