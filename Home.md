@@ -27,7 +27,7 @@ deposition lab | |
 6-BM-A | bach | https://github.com/APS-6BM-MPE/ipython-s6bm
 6-ID |  |
 HT-HEDM at 6-ID-D | bach | (*) https://github.com/APS-HT-HEDM/ipython-ht-hedm
-8-ID |  |
+8-ID | s8idapps | https://github.com/APS-8ID-TRR/ipython-8idiuser
 USAXS at 9-ID-C | usaxsserver.xray | (*) https://github.com/APS-USAXS/ipython-usaxs
 12-ID-B | eggplant.xray | https://github.com/APS-12IDB-GISAXS/ipython-s12idb
 29-ID | groggy.xray | https://github.com/APS-29ID-IEX/ipython-29id
