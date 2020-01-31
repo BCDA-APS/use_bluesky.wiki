@@ -21,7 +21,7 @@ test EPICS PV: `S:SRcurrentAI` (APS Storage Ring Current)
 
 ```bash
 conda create -n ${CONDA_ENVIRONMENT} -y \
-    python=3.7 ipython jupyter pymongo pygobject
+    python=3.7 ipython jupyter pymongo pygobject psutil
 
 conda activate ${CONDA_ENVIRONMENT}
 ```
