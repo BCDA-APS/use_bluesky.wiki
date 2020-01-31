@@ -1,0 +1,58 @@
+Shell scripts (bash) to install bluesky packages.
+Also short tests for key packages.
+
+revision: 2020-01-30
+
+## definitions
+
+```bash
+source /APSshare/miniconda/x86_64/bin/activate
+
+export CONDA_ENVIRONMENT=bluesky_2020_1
+```
+
+## installation
+
+test EPICS PV: `S:SRcurrentAI` (APS Storage Ring Current)
+
+### conda environment
+
+```bash
+conda create -n ${CONDA_ENVIRONMENT} -y \
+    python=3.7 ipython jupyter pymongo pygobject
+
+conda activate ${CONDA_ENVIRONMENT}
+```
+
+### EPICS packages
+
+```bash
+conda install -y -c conda-forge epicscorelibs pyEpics
+python -c "import epics; print(epics.caget('S:SRcurrentAI'))"
+```
+
+### Bluesky packages
+
+```bash
+conda install -y \
+    -c defaults -c conda-forge -c nsls2forge -c aps-anl-tag \
+    pyEpics pyRestTable stdlogpj apstools \
+    bluesky databroker event-model ophyd hklpy
+python -c "import ophyd; sr = ophyd.EpicsSignal('S:SRcurrentAI', name='sr'); print(sr.value)"
+```
+
+### specific package updates
+
+```bash
+pip install ophyd==1.4.0rc4
+python -c "import ophyd; sr = ophyd.EpicsSignal('S:SRcurrentAI', name='sr'); print(sr.value)"
+```
+
+## remove/reset
+
+In case you want to remove (for reinstall)
+
+```bash
+conda deactivate
+conda env remove -n ${CONDA_ENVIRONMENT}
+```
