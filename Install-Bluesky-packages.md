@@ -1,5 +1,6 @@
 Shell scripts (bash) to install bluesky packages.
 Also short tests for key packages.
+Probably need a different recipe for jupyter notebooks.
 
 revision: 2020-01-30
 
