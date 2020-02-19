@@ -59,7 +59,7 @@ python -c "import ophyd; pv= ophyd.EpicsSignal(${TEST_PV}, name='pv'); print(pv.
 
 # incompatibilities installing apstools >1.1.16 from conda or pip
 # install most recent release on PyPI, ignoring dependencies
-pip install apstools --no-deps
+pip install -U apstools --no-deps
 ```
 
 ## remove/reset
