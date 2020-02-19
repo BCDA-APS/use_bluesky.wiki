@@ -57,7 +57,8 @@ python -c "import ophyd; pv= ophyd.EpicsSignal(${TEST_PV}, name='pv'); print(pv.
 pip install ophyd==1.4.0rc4
 python -c "import ophyd; pv= ophyd.EpicsSignal(${TEST_PV}, name='pv'); print(pv.value)"
 
-# can;t seem to install apstools >1.1.16 from conda or pip, various incompatibilities reported
+# can;t seem to install apstools >1.1.16 from conda or pip
+# various incompatibilities reported
 # install from source works fine
 cd ~/Documents
 git clone https://github.com/BCDA-APS/apstools
