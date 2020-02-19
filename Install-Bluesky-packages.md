@@ -45,7 +45,7 @@ conda install -y \
     bluesky databroker event-model ophyd pygobject \
     apstools pyRestTable pvview spec2nexus stdlogpj \
     pydm
-conda install hklpy -c lightsource2-tag
+conda install hklpy -y -c lightsource2-tag
 python -c "import ophyd; pv= ophyd.EpicsSignal(${TEST_PV}, name='pv'); print(pv.value)"
 ```
 
