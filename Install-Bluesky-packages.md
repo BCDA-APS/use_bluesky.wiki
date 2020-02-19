@@ -41,9 +41,9 @@ python -c "import epics; print(epics.caget(${TEST_PV}))"
 
 ```bash
 conda install -y \
-    -c defaults -c conda-forge -c nsls2forge -c aps-anl-tag \
+    -c defaults -c conda-forge -c nsls2forge -c aps-anl-tag -c pydm-tag \
     bluesky databroker event-model ophyd hklpy \
-    pyRestTable stdlogpj apstools
+    pyRestTable stdlogpj apstools pydm spec2nexus
 python -c "import ophyd; pv= ophyd.EpicsSignal(${TEST_PV}, name='pv'); print(pv.value)"
 ```
 
