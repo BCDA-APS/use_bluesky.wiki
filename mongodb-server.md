@@ -11,6 +11,14 @@ install_sentinels(db.reg.config, version=1)
 
 # mongodb installation (Ubuntu)
 
+* NAME="Ubuntu"
+* VERSION="19.10 (Eoan Ermine)"
+* ID=ubuntu
+* ID_LIKE=debian
+* PRETTY_NAME="Ubuntu 19.10"
+* VERSION_ID="19.10"
+
+
 https://docs.mongodb.com/manual/tutorial/install-mongodb-on-ubuntu/
 
 * execute all commands as root
