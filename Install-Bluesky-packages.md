@@ -24,7 +24,7 @@ export TEST_PV="'S:SRcurrentAI'"
 ```bash
 # note: problems when using python 3.8, drop to 3.7 for now
 conda create -n ${CONDA_ENVIRONMENT} -y \
-    python=3.7 ipython jupyter pymongo pygobject psutil
+    python=3.7 ipython jupyter pymongo psutil
 
 conda activate ${CONDA_ENVIRONMENT}
 ```
@@ -42,7 +42,7 @@ python -c "import epics; print(epics.caget(${TEST_PV}))"
 ```bash
 conda install -y \
     -c defaults -c conda-forge -c nsls2forge -c aps-anl-tag -c pydm-tag \
-    bluesky databroker event-model ophyd hklpy \
+    bluesky databroker event-model ophyd hklpy pygobject \
     pyRestTable stdlogpj apstools pydm spec2nexus
 python -c "import ophyd; pv= ophyd.EpicsSignal(${TEST_PV}, name='pv'); print(pv.value)"
 ```
