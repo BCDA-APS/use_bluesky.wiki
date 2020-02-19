@@ -57,7 +57,7 @@ python -c "import ophyd; pv= ophyd.EpicsSignal(${TEST_PV}, name='pv'); print(pv.
 pip install ophyd==1.4.0rc4
 python -c "import ophyd; pv= ophyd.EpicsSignal(${TEST_PV}, name='pv'); print(pv.value)"
 
-# bluesky 1.6.0rc4 for compatibility with hkl & hklpy
+# bluesky 1.6.0rc4 because ___________________ (?)
 pip install bluesky==1.6.0rc4
 python -c "import gi; gi.require_version('Hkl', '5.0'); from hkl.diffract import E6C"
 
