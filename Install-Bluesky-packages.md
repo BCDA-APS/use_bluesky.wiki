@@ -44,7 +44,8 @@ conda install -y \
     -c defaults -c conda-forge -c nsls2forge -c aps-anl-tag -c pydm-tag \
     bluesky databroker event-model ophyd pygobject \
     apstools pyRestTable pvview spec2nexus stdlogpj \
-    pydm
+    pydm \
+    imagecodecs
 conda install hklpy -y -c lightsource2-tag
 python -c "import ophyd; pv= ophyd.EpicsSignal(${TEST_PV}, name='pv'); print(pv.value)"
 ```
