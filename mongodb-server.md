@@ -22,4 +22,5 @@ echo "deb [ arch=amd64,arm64 ] https://repo.mongodb.org/apt/ubuntu bionic/mongod
 apt-get update
 apt-get install -y mongodb-org
 systemctl start mongod
+systemctl enable mongod
 ```
