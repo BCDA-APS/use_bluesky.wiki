@@ -1,5 +1,12 @@
 Shell scripts (bash) to install bluesky packages.
 Also short tests for key packages.
+
+This content is now available in date-stamped scripts, since [installation steps seem to change over time](https://github.com/BCDA-APS/use_bluesky/issues/43).  See the [`/python_installation`](https://github.com/BCDA-APS/use_bluesky/tree/master/python_installation) directory for installation scripts such as [`setup_aps_2020_1.sh`](https://github.com/BCDA-APS/use_bluesky/blob/master/python_installation/setup_aps_2020_1.sh).
+
+2020-02-20, PRJ: The remainder of this page is archived in-place for now.
+
+-------------
+
 Probably need a different recipe for jupyter notebooks.
 
 revision: 2020-02-19
