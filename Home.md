@@ -24,7 +24,7 @@ deposition lab | |
 1-ID | bach | https://github.com/APS-1ID-MPE/ipython-s1id
 2-BM | arcturus.xray | https://github.com/APS-2BM-MIC/ipython-user2bmb
 3-ID | otz (then s3idapps) | https://github.com/APS-3ID-IXN/ipython-s3blue
-4-ID-Polar | otz (then s4idapps) | https://github.com/APS-4ID-POLAR/ipython-polar
+4-ID-Polar | s100idapps | https://github.com/APS-4ID-POLAR/ipython-polar
 6-BM-A | bach | https://github.com/APS-6BM-MPE/ipython-s6bm
 6-ID |  |
 HT-HEDM at 6-ID-D | bach | (*) https://github.com/APS-HT-HEDM/ipython-ht-hedm
