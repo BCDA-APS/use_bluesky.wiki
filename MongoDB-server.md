@@ -1,4 +1,10 @@
-# mongodb installation (Ubuntu)
+# MongoDB installation
+
+## APS (RedHat)
+
+For the MongoDB server at APS beam lines, use `s100apps.xray.aps.anl.gov`.  
+
+## (Ubuntu)
 
 * NAME="Ubuntu"
 * VERSION="19.10 (Eoan Ermine)"
@@ -64,14 +70,19 @@ metadatastore:
 
 # first use
 
-This is a one-time setup for an instance of a mongodb server and collection to fix this exception report: `RuntimeError: there is no version sentinel for the resource collection`
+If you did not use the `make_catalog.py` program to create the YAML file, you may need to 
+install the _version sentinels_ in the MongoDB collection.  This is a one-time setup for 
+an instance of a mongodb server and collection to fix this exception 
+report: `RuntimeError: there is no version sentinel for the resource collection`
 
 EXAMPLE
 
 Consider a YAML file named `cat_name.yml`.  Access the catalog with either of these constructors:
 
-    db = databroker.Broker.named("cat_name.yml")
-    db = databroker.catalog["cat_name"]
+    db = databroker.Broker.named("cat_name.yml")  # the old-style v0 API
+    db = databroker.catalog["cat_name"]           # preferred
+
+## Install Version Sentinels
 
 Then install the version sentinels with these commands:
 
