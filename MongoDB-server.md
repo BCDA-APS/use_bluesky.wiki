@@ -68,23 +68,23 @@ metadatastore:
   module: databroker.headersource.mongo
 ```
 
-# first use
+# Define a databroker instance
 
-If you did not use the `make_catalog.py` program to create the YAML file, you may need to 
-install the _version sentinels_ in the MongoDB collection.  This is a one-time setup for 
-an instance of a mongodb server and collection to fix this exception 
-report: `RuntimeError: there is no version sentinel for the resource collection`
-
-EXAMPLE
-
-Consider the YAML file `~/.config/databroker/45id_xrf.yml`.  Access the catalog with either of these constructors:
+Consider the YAML file `~/.config/databroker/45id_xrf.yml`, create a `db` instance with either of these constructors:
 
     db = databroker.catalog["45id_xrf"]           # preferred
     db = databroker.Broker.named("45id_xrf.yml")  # the old-style v0 API
 
-## Install Version Sentinels
+# first use
 
-Then install the version sentinels with these commands:
+If you did not use the `make_catalog.py` program to create the YAML file, you may need to 
+install the _version sentinels_ in the MongoDB collection.  This is a *one-time setup* for 
+an instance of a mongodb server and collection to fix this exception 
+report: `RuntimeError: there is no version sentinel for the resource collection`
+
+## Install Version Sentinels (if did not use `make_catalog.py`)
+
+With a `db` instance (as shown above), install the version sentinels with these commands:
 
     from databroker.assets.utils import install_sentinels
     install_sentinels(db.v1._config["metadatastore"]["config"], version=1)
