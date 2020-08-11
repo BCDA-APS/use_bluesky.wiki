@@ -41,28 +41,28 @@ setup (see below) to install version sentinels for databroker in the pertinent M
 EXAMPLE
 
 ```
-bash ~/.config/databroker $ ~/Documents/projects/use_bluesky/admin/make_catalog.yml wow test_4
-wrote: test_4.yml
-test_4: installing version sentinels
+bash ~/.config/databroker $ ~/Documents/projects/use_bluesky/admin/make_catalog.yml s100apps.xray.aps.anl.gov 45id_xrf
+wrote: 45id_xrf.yml
+45id_xrf: installing version sentinels
 runs in the catalog: 0
-bash ~/.config/databroker $ ~/Documents/projects/use_bluesky/admin/make_catalog.yml wow test_4
-wrote: test_4.yml
-test_4: version sentinels already installed
+bash ~/.config/databroker $ ~/Documents/projects/use_bluesky/admin/make_catalog.yml s100apps.xray.aps.anl.gov 45id_xrf
+wrote: 45id_xrf.yml
+45id_xrf: version sentinels already installed
 runs in the catalog: 0
-bash ~/.config/databroker $ more test_4.yml
+bash ~/.config/databroker $ more 45id_xrf.yml
 assets:
   class: Registry
   config:
-    database: test_4-resources
-    host: wow
+    database: 45id_xrf-resources
+    host: s100apps.xray.aps.anl.gov 
     port: 27017
   module: databroker.assets.mongo
 description: heavyweight shared database
 metadatastore:
   class: MDS
   config:
-    database: test_4-runs
-    host: wow
+    database: 45id_xrf-runs
+    host: s100apps.xray.aps.anl.gov 
     port: 27017
     timezone: US/Central
   module: databroker.headersource.mongo
@@ -77,10 +77,10 @@ report: `RuntimeError: there is no version sentinel for the resource collection`
 
 EXAMPLE
 
-Consider a YAML file named `cat_name.yml`.  Access the catalog with either of these constructors:
+Consider the YAML file `~/.config/databroker/45id_xrf.yml`.  Access the catalog with either of these constructors:
 
-    db = databroker.Broker.named("cat_name.yml")  # the old-style v0 API
-    db = databroker.catalog["cat_name"]           # preferred
+    db = databroker.catalog["45id_xrf"]           # preferred
+    db = databroker.Broker.named("45id_xrf.yml")  # the old-style v0 API
 
 ## Install Version Sentinels
 
