@@ -4,7 +4,9 @@
 
 For the MongoDB server at APS beam lines, use `s100apps.xray.aps.anl.gov`.  
 
-## (Ubuntu)
+## Debian (Ubuntu, Linux Mint, ...)
+
+For Linux OS using a Debian (or derivative such as Ubuntu or Linux Mint) distribution, follow here.
 
 * NAME="Ubuntu"
 * VERSION="19.10 (Eoan Ermine)"
