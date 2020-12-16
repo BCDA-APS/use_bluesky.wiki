@@ -42,6 +42,12 @@ for databroker in the pertinent MongoDB databases.
 
 EXAMPLE
 
+Note: Here we create a catalog named `quokka_intake`.  *There is no established convention.*
+To consider enabling the goal of _easily discoverable data repositories_, consider
+a consistent pattern such as the beam line and station: 45-ID-B might use a catalog
+named `45idb` or some pattern including that (perhaps `45idb_2021` for all data collected
+in the year 2021).
+
 ```sh
 bash ~ $ make_catalog.py poof quokka_intake -o ~/.local/share/intake
 wrote: /home/prjemian/.local/share/intake/quokka_intake.yml
