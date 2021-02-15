@@ -31,6 +31,7 @@ HT-HEDM at 6-ID-D | bach | (*) https://github.com/APS-HT-HEDM/ipython-ht-hedm
 8-ID | s8idapps | https://github.com/APS-8ID-DYS/ipython-8idiuser
 USAXS at 9-ID-C | usaxsserver.xray | (*) https://github.com/APS-USAXS/ipython-usaxs
 12-ID-B | eggplant.xray | https://github.com/APS-12IDB-GISAXS/ipython-s12idb
+16-ID lauetest | s100idapps | 
 29-ID | groggy.xray | https://github.com/APS-29ID-IEX/ipython-29id
 30-ID | s100idapps | https://github.com/APS-30ID-IXN/ipython-ixs
 32-ID-C | 32idcws.xray  | https://github.com/APS-32IDC-MIC/ipython-32idc
