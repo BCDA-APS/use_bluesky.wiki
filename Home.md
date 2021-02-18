@@ -18,9 +18,9 @@ mongodb port: 27017
 
 facility | db host | URL for GitHub organization
 ---- | ---- | ----
-bcda | otz & wow | https://github.com/BCDA-APS/use_bluesky
+bcda | otz (also wow) | https://github.com/BCDA-APS/use_bluesky
 deposition lab | |
-1-BM | FIXME: rutherford | https://github.com/APS-1BM-OPT
+1-BM | | https://github.com/APS-1BM-OPT
 1-ID | bach | https://github.com/APS-1ID-MPE/ipython-s1id
 2-BM | arcturus.xray | https://github.com/APS-2BM-MIC/ipython-user2bmb
 3-ID | otz (then s3idapps) | https://github.com/APS-3ID-IXN/ipython-s3blue
@@ -35,7 +35,7 @@ USAXS at 9-ID-C | usaxsserver.xray | (*) https://github.com/APS-USAXS/ipython-us
 29-ID | groggy.xray | https://github.com/APS-29ID-IEX/ipython-29id
 30-ID | s100idapps | https://github.com/APS-30ID-IXN/ipython-ixs
 32-ID-C | 32idcws.xray  | https://github.com/APS-32IDC-MIC/ipython-32idc
-34-ID-E | xmd34id.xray |
+34-ID-E | |
 
 * naming variant since this instrument has moved to several beam lines
 
