@@ -4,6 +4,8 @@
 
 For the MongoDB server at APS beam lines, use `s100apps.xray.aps.anl.gov`.  
 
+Soon to be replaced by `dbbluesky1`, `dbbluesky2`, ...
+
 ## Debian (Ubuntu, Linux Mint, ...)
 
 For Linux OS using a Debian (or derivative such as Ubuntu or Linux Mint) distribution, follow here.
