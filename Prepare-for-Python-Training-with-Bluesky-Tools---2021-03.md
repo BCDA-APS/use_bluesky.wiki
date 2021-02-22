@@ -1,0 +1,305 @@
+# Prepare Workstation for Python Training with Bluesky tools
+
+revision: 2021-02-22
+
+Without much explanation, these are the steps to prepare (install the
+various components) the workstation for the Python Training with Bluesky
+Tools.
+
+The training will be setup in a virtual workstation containing docker containers providing 2 EPICS IOCs.
+
+- [Prepare Workstation for Python Training with Bluesky tools](#prepare-workstation-for-python-training-with-bluesky-tools)
+  - [Docker VMs](#docker-vms)
+    - [`ad:` simulates (2-D) area detector](#ad-simulates-2-d-area-detector)
+    - [`ioc:` simulates motors, 1-D detectors, other tools](#ioc-simulates-motors-1-d-detectors-other-tools)
+  - [MongoDB server](#mongodb-server)
+  - [Python (includes Bluesky tools)](#python-includes-bluesky-tools)
+    - [Miniconda](#miniconda)
+    - [Bluesky](#bluesky)
+  - [Instrument Package](#instrument-package)
+  - [Test](#test)
+  - [Now, start to use Bluesky](#now-start-to-use-bluesky)
+
+## Docker VMs
+
+The EPICS VMs will be managed from bash shell scripts.  Make a
+local directory for starter scripts.  
+
+    mkdir ~/bin
+    # put in the PATH for this session
+    export PATH=~/bin:${PATH}
+    # put it in the PATH for new sessions
+    echo "export PATH=~/bin:\${PATH}" >> ~/.bash_aliases
+
+### `ad:` simulates (2-D) area detector
+
+The docker images will download on first use.  Install the scripts to manage the area detector VM:
+
+    cd ~/bin
+    wget https://raw.githubusercontent.com/prjemian/epics-docker/master/n4_areaDetector/start_adsim.sh
+    wget https://raw.githubusercontent.com/prjemian/epics-docker/master/n3_synApps/remove_container.sh
+
+Start the `ad:` EPICS VM (_IOC_ in the EPICS-speaking world):
+
+    start_adsim.sh ad
+
+    # put in the PATH for this session
+    export PATH=~/bin:${PATH}
+
+Test that docker container `iocad` is running and provides its EPICS
+IOC.  Use EPICS command (`caget`) within the container:
+
+    user@localhost:~ $ docker exec iocad caget ad:cam1:Acquire
+    ad:cam1:Acquire             Done
+
+### `ioc:` simulates motors, 1-D detectors, other tools
+
+The docker images will download on first use.  Install the scripts to manage the general purpose VM:
+
+    cd ~/bin
+    wget https://raw.githubusercontent.com/prjemian/epics-docker/master/n3_synApps/start_xxx.sh
+    wget https://raw.githubusercontent.com/prjemian/epics-docker/master/n3_synApps/remove_container.sh
+
+Start the `ioc:` EPICS VM (_IOC_ in the EPICS-speaking world):
+
+    start_xxx.sh ioc
+
+Test that docker container `iocioc` is running and provides its EPICS
+IOC.  Use EPICS command (`caget`) within the container:
+
+    user@localhost:~ $ docker exec iocioc caget ioc:UPTIME
+    ioc:UPTIME                     00:00:15
+
+## MongoDB server
+
+Install MongoDB in the training workstation.
+https://docs.mongodb.com/manual/tutorial/install-mongodb-on-ubuntu/
+
+No additional configuration needed for this step.
+
+## Python (includes Bluesky tools)
+
+### Miniconda
+
+see: https://github.com/BCDA-APS/use_bluesky/blob/main/install/miniconda.md#install-miniconda
+
+    mkdir ~/Apps
+    cd /tmp
+    wget http://repo.continuum.io/miniconda/Miniconda3-latest-Linux-x86_64.sh -O miniconda.sh
+    bash miniconda.sh -b -p $HOME/Apps/miniconda
+    # source "$HOME/miniconda/etc/profile.d/conda.sh"
+
+### Bluesky
+
+Install Bluesky into a custom conda environment using a YAML file.
+Start with a conda base environment activated:
+
+    source $HOME/Apps/miniconda/bin/activate
+    cd /tmp
+    wget https://github.com/BCDA-APS/use_bluesky/raw/main/install/environment_2021_1.yml
+    conda env create -f environment_2021_1.yml
+    conda activate bluesky_2021_1
+
+## Instrument Package
+
+In the training workstation, clone the instrument package (for this training) from GitHub:
+
+    cd ~/.ipython/profile_bluesky/startup
+    git clone https://github.com/BCDA-APS/bluesky_instrument_training .
+
+Make a shortcut to the bash shell script starter:
+
+    cd ~/bin
+    ln -s ~/.ipython/profile_bluesky/startup/blueskyStarter.sh ./blueskyClass.sh
+
+Install the databroker configuration for MongoDB:
+
+    mkdir -p ~/.local/share/intake
+    cp ~/.ipython/profile_bluesky/startup/bluesky_class.yml ~/.local/share/intake
+
+## Test
+
+Test that this works:
+
+    cd /tmp
+    blueskyClass.sh
+
+That should startup. With no errors.
+
+<details>
+<summary>Typical output during startup</summary>
+
+```
+(base) prjemian@zap:/tmp$ blueskyClass.sh 
+Python 3.8.5 (default, Sep  4 2020, 07:30:14) 
+Type 'copyright', 'credits' or 'license' for more information
+IPython 7.20.0 -- An enhanced Interactive Python. Type '?' for help.
+
+IPython profile: bluesky
+Activating auto-logging. Current session state plus future input saved.
+Filename       : /tmp/.logs/ipython_console.log
+Mode           : rotate
+Output logging : True
+Raw input log  : False
+Timestamping   : True
+State          : active
+I Mon-14:49:34 - ############################################################ startup
+I Mon-14:49:34 - logging started
+I Mon-14:49:34 - logging level = 10
+I Mon-14:49:34 - /home/prjemian/.ipython-bluesky/profile_bluesky/startup/instrument/collection.py
+I Mon-14:49:34 - /home/prjemian/.ipython-bluesky/profile_bluesky/startup/instrument/mpl/console.py
+I Mon-14:49:35 - bluesky framework
+I Mon-14:49:35 - /home/prjemian/.ipython-bluesky/profile_bluesky/startup/instrument/framework/check_python.py
+I Mon-14:49:35 - /home/prjemian/.ipython-bluesky/profile_bluesky/startup/instrument/framework/check_bluesky.py
+I Mon-14:49:35 - /home/prjemian/.ipython-bluesky/profile_bluesky/startup/instrument/framework/initialize.py
+I Mon-14:49:36 - /home/prjemian/.ipython-bluesky/profile_bluesky/startup/instrument/framework/metadata.py
+I Mon-14:49:36 - /home/prjemian/.ipython-bluesky/profile_bluesky/startup/instrument/framework/callbacks.py
+I Mon-14:49:36 - writing to SPEC file: /tmp/20210222-144936.dat
+I Mon-14:49:36 -    >>>>   Using default SPEC file name   <<<<
+I Mon-14:49:36 -    file will be created when bluesky ends its next scan
+I Mon-14:49:36 -    to change SPEC file, use command:   newSpecFile('title')
+I Mon-14:49:36 - /home/prjemian/.ipython-bluesky/profile_bluesky/startup/instrument/devices/area_detector.py
+I Mon-14:49:36 - /home/prjemian/.ipython-bluesky/profile_bluesky/startup/instrument/devices/calculation_records.py
+I Mon-14:49:38 - /home/prjemian/.ipython-bluesky/profile_bluesky/startup/instrument/devices/ioc_stats.py
+I Mon-14:49:38 - /home/prjemian/.ipython-bluesky/profile_bluesky/startup/instrument/devices/motors.py
+I Mon-14:49:38 - /home/prjemian/.ipython-bluesky/profile_bluesky/startup/instrument/devices/noisy.py
+I Mon-14:49:38 - /home/prjemian/.ipython-bluesky/profile_bluesky/startup/instrument/devices/scaler.py
+I Mon-14:49:39 - /home/prjemian/.ipython-bluesky/profile_bluesky/startup/instrument/devices/shutter.py
+I Mon-14:49:39 - /home/prjemian/.ipython-bluesky/profile_bluesky/startup/instrument/plans/peak_finder_example.py
+```
+
+</details>
+
+<details>
+<summary>Show what objects are defined</summary>
+
+```python
+In [1]: listobjects()
+========= ================================ ============== =================
+name      ophyd structure                  EPICS PV       label(s)         
+========= ================================ ============== =================
+I0        EpicsSignalRO                    ioc:scaler1.S2 counter channel  
+adsimdet  MySimDetector                    ad:            area_detector    
+calcouts  UserCalcoutDevice                ioc:                            
+calcs     UserCalcsDevice                  ioc:                            
+diode     EpicsSignalRO                    ioc:scaler1.S4 counter channel  
+ioc_stats IocInfoDevice                    ioc:                            
+m1        EpicsMotor                       ioc:m1         motor            
+m10       EpicsMotor                       ioc:m10        motor            
+m11       EpicsMotor                       ioc:m11        motor            
+m12       EpicsMotor                       ioc:m12        motor            
+m13       EpicsMotor                       ioc:m13        motor            
+m14       EpicsMotor                       ioc:m14        motor            
+m15       EpicsMotor                       ioc:m15        motor            
+m16       EpicsMotor                       ioc:m16        motor            
+m2        EpicsMotor                       ioc:m2         motor            
+m3        EpicsMotor                       ioc:m3         motor            
+m4        EpicsMotor                       ioc:m4         motor            
+m5        EpicsMotor                       ioc:m5         motor            
+m6        EpicsMotor                       ioc:m6         motor            
+m7        EpicsMotor                       ioc:m7         motor            
+m8        EpicsMotor                       ioc:m8         motor            
+m9        EpicsMotor                       ioc:m9         motor            
+noisy     EpicsSignalRO                    ioc:userCalc1  detectors        
+scaler1   ScalerCH                         ioc:scaler1    detectors scalers
+scint     EpicsSignalRO                    ioc:scaler1.S3 counter channel  
+shutter   SimulatedApsPssShutterWithStatus                shutters         
+timebase  EpicsSignalRO                    ioc:scaler1.S1 counter channel  
+========= ================================ ============== =================
+
+Out[1]: <pyRestTable.rest_table.Table at 0x7f72ec2da190>
+
+```
+
+</details>
+
+<details>
+<summary><tt>%wa</tt>: Show all motor positions (and other info, too)</summary>
+
+```python
+In [2]: %wa
+area_detector
+  Local variable name                    Ophyd name (to be recorded as metadata)
+  adsimdet                               adsimdet                              
+
+motor
+  Positioner                     Value       Low Limit   High Limit  Offset     
+  m1                             0.0         -32000.0    32000.0     0.0        
+  m10                            0.0         -32000.0    32000.0     0.0        
+  m11                            0.0         -32000.0    32000.0     0.0        
+  m12                            0.0         -32000.0    32000.0     0.0        
+  m13                            0.0         -32000.0    32000.0     0.0        
+  m14                            0.0         -32000.0    32000.0     0.0        
+  m15                            0.0         -32000.0    32000.0     0.0        
+  m16                            0.0         -32000.0    32000.0     0.0        
+  m2                             0.0         -32000.0    32000.0     0.0        
+  m3                             0.0         -32000.0    32000.0     0.0        
+  m4                             0.0         -32000.0    32000.0     0.0        
+  m5                             0.0         -32000.0    32000.0     0.0        
+  m6                             0.0         -32000.0    32000.0     0.0        
+  m7                             0.0         -32000.0    32000.0     0.0        
+  m8                             0.0         -32000.0    32000.0     0.0        
+  m9                             0.0         -32000.0    32000.0     0.0        
+
+  Local variable name                    Ophyd name (to be recorded as metadata)
+  m1                                     m1                                    
+  m10                                    m10                                   
+  m11                                    m11                                   
+  m12                                    m12                                   
+  m13                                    m13                                   
+  m14                                    m14                                   
+  m15                                    m15                                   
+  m16                                    m16                                   
+  m2                                     m2                                    
+  m3                                     m3                                    
+  m4                                     m4                                    
+  m5                                     m5                                    
+  m6                                     m6                                    
+  m7                                     m7                                    
+  m8                                     m8                                    
+  m9                                     m9                                    
+
+detectors
+  Local variable name                    Ophyd name (to be recorded as metadata)
+  noisy                                  noisy                                 
+  scaler1                                scaler1                               
+
+scalers
+  Local variable name                    Ophyd name (to be recorded as metadata)
+  scaler1                                scaler1                               
+
+counter
+  Local variable name                    Ophyd name (to be recorded as metadata)
+  I0                                     I0                                    
+  diode                                  diode                                 
+  scaler1.channels.chan01.s              timebase                              
+  scaler1.channels.chan02.s              I0                                    
+  scaler1.channels.chan03.s              scint                                 
+  scaler1.channels.chan04.s              diode                                 
+  scint                                  scint                                 
+  timebase                               timebase                              
+
+channel
+  Local variable name                    Ophyd name (to be recorded as metadata)
+  I0                                     I0                                    
+  diode                                  diode                                 
+  scaler1.channels.chan01.s              timebase                              
+  scaler1.channels.chan02.s              I0                                    
+  scaler1.channels.chan03.s              scint                                 
+  scaler1.channels.chan04.s              diode                                 
+  scint                                  scint                                 
+  timebase                               timebase                              
+
+shutters
+  Local variable name                    Ophyd name (to be recorded as metadata)
+  shutter                                shutter                               
+
+```
+
+</details>
+
+## Now, start to use Bluesky
+
+See the quick-reference [Guide: First Steps with
+Bluesky](https://github.com/BCDA-APS/use_bluesky/blob/main/first_steps_guide.md)
+for the first commands to use.
