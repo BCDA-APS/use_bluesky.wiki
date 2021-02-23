@@ -1,6 +1,6 @@
 # Prepare Workstation for Python Training with Bluesky tools
 
-revision: 2021-02-22
+revision: 2021-02-23
 
 Without much explanation, these are the steps to prepare (install the
 various components) the workstation for the Python Training with Bluesky
@@ -10,12 +10,13 @@ The training will be setup in a virtual workstation containing docker containers
 
 - [Prepare Workstation for Python Training with Bluesky tools](#prepare-workstation-for-python-training-with-bluesky-tools)
   - [Docker VMs](#docker-vms)
-    - [`ad:` simulates (2-D) area detector](#ad-simulates-2-d-area-detector)
-    - [`ioc:` simulates motors, 1-D detectors, other tools](#ioc-simulates-motors-1-d-detectors-other-tools)
+    - [IOC `ad:` (Area Detector) simulates (2-D) area detector](#ioc-ad-area-detector-simulates-2-d-area-detector)
+    - [IOC `gp:` (General Purpose) simulates motors, 1-D detectors, other tools](#ioc-gp-general-purpose-simulates-motors-1-d-detectors-other-tools)
   - [MongoDB server](#mongodb-server)
   - [Python (includes Bluesky tools)](#python-includes-bluesky-tools)
     - [Miniconda](#miniconda)
     - [Bluesky](#bluesky)
+  - [IPython directory and profile](#ipython-directory-and-profile)
   - [Instrument Package](#instrument-package)
   - [Test](#test)
   - [Now, start to use Bluesky](#now-start-to-use-bluesky)
@@ -31,7 +32,7 @@ local directory for starter scripts.
     # put it in the PATH for new sessions
     echo "export PATH=~/bin:\${PATH}" >> ~/.bash_aliases
 
-### `ad:` simulates (2-D) area detector
+### IOC `ad:` (Area Detector) simulates (2-D) area detector
 
 The docker images will download on first use.  Install the scripts to manage the area detector VM:
 
@@ -52,7 +53,7 @@ IOC.  Use EPICS command (`caget`) within the container:
     user@localhost:~ $ docker exec iocad caget ad:cam1:Acquire
     ad:cam1:Acquire             Done
 
-### `ioc:` simulates motors, 1-D detectors, other tools
+### IOC `gp:` (General Purpose) simulates motors, 1-D detectors, other tools
 
 The docker images will download on first use.  Install the scripts to manage the general purpose VM:
 
@@ -60,15 +61,15 @@ The docker images will download on first use.  Install the scripts to manage the
     wget https://raw.githubusercontent.com/prjemian/epics-docker/master/n3_synApps/start_xxx.sh
     wget https://raw.githubusercontent.com/prjemian/epics-docker/master/n3_synApps/remove_container.sh
 
-Start the `ioc:` EPICS VM (_IOC_ in the EPICS-speaking world):
+Start the `gp:` EPICS VM (_IOC_ in the EPICS-speaking world):
 
-    start_xxx.sh ioc
+    start_xxx.sh gp
 
-Test that docker container `iocioc` is running and provides its EPICS
+Test that docker container `iocgp` is running and provides its EPICS
 IOC.  Use EPICS command (`caget`) within the container:
 
-    user@localhost:~ $ docker exec iocioc caget ioc:UPTIME
-    ioc:UPTIME                     00:00:15
+    user@localhost:~ $ docker exec iocgp caget gp:UPTIME
+    gp:UPTIME                     00:00:15
 
 ## MongoDB server
 
@@ -182,33 +183,33 @@ In [1]: listobjects()
 ========= ================================ ============== =================
 name      ophyd structure                  EPICS PV       label(s)         
 ========= ================================ ============== =================
-I0        EpicsSignalRO                    ioc:scaler1.S2 counter channel  
+I0        EpicsSignalRO                    gp:scaler1.S2 counter channel  
 adsimdet  MySimDetector                    ad:            area_detector    
-calcouts  UserCalcoutDevice                ioc:                            
-calcs     UserCalcsDevice                  ioc:                            
-diode     EpicsSignalRO                    ioc:scaler1.S4 counter channel  
-ioc_stats IocInfoDevice                    ioc:                            
-m1        EpicsMotor                       ioc:m1         motor            
-m10       EpicsMotor                       ioc:m10        motor            
-m11       EpicsMotor                       ioc:m11        motor            
-m12       EpicsMotor                       ioc:m12        motor            
-m13       EpicsMotor                       ioc:m13        motor            
-m14       EpicsMotor                       ioc:m14        motor            
-m15       EpicsMotor                       ioc:m15        motor            
-m16       EpicsMotor                       ioc:m16        motor            
-m2        EpicsMotor                       ioc:m2         motor            
-m3        EpicsMotor                       ioc:m3         motor            
-m4        EpicsMotor                       ioc:m4         motor            
-m5        EpicsMotor                       ioc:m5         motor            
-m6        EpicsMotor                       ioc:m6         motor            
-m7        EpicsMotor                       ioc:m7         motor            
-m8        EpicsMotor                       ioc:m8         motor            
-m9        EpicsMotor                       ioc:m9         motor            
-noisy     EpicsSignalRO                    ioc:userCalc1  detectors        
-scaler1   ScalerCH                         ioc:scaler1    detectors scalers
-scint     EpicsSignalRO                    ioc:scaler1.S3 counter channel  
+calcouts  UserCalcoutDevice                gp:                            
+calcs     UserCalcsDevice                  gp:                            
+diode     EpicsSignalRO                    gp:scaler1.S4 counter channel  
+ioc_stats IocInfoDevice                    gp:                            
+m1        EpicsMotor                       gp:m1         motor            
+m10       EpicsMotor                       gp:m10        motor            
+m11       EpicsMotor                       gp:m11        motor            
+m12       EpicsMotor                       gp:m12        motor            
+m13       EpicsMotor                       gp:m13        motor            
+m14       EpicsMotor                       gp:m14        motor            
+m15       EpicsMotor                       gp:m15        motor            
+m16       EpicsMotor                       gp:m16        motor            
+m2        EpicsMotor                       gp:m2         motor            
+m3        EpicsMotor                       gp:m3         motor            
+m4        EpicsMotor                       gp:m4         motor            
+m5        EpicsMotor                       gp:m5         motor            
+m6        EpicsMotor                       gp:m6         motor            
+m7        EpicsMotor                       gp:m7         motor            
+m8        EpicsMotor                       gp:m8         motor            
+m9        EpicsMotor                       gp:m9         motor            
+noisy     EpicsSignalRO                    gp:userCalc1  detectors        
+scaler1   ScalerCH                         gp:scaler1    detectors scalers
+scint     EpicsSignalRO                    gp:scaler1.S3 counter channel  
 shutter   SimulatedApsPssShutterWithStatus                shutters         
-timebase  EpicsSignalRO                    ioc:scaler1.S1 counter channel  
+timebase  EpicsSignalRO                    gp:scaler1.S1 counter channel  
 ========= ================================ ============== =================
 
 Out[1]: <pyRestTable.rest_table.Table at 0x7f72ec2da190>
