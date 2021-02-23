@@ -100,6 +100,10 @@ Start with a conda base environment activated:
     conda env create -f environment_2021_1.yml
     conda activate bluesky_2021_1
 
+## IPython directory and profile
+
+    ipython profile create --profile-dir=${HOME}/.ipython-bluesky bluesky
+
 ## Instrument Package
 
 In the training workstation, clone the instrument package (for this training) from GitHub:
