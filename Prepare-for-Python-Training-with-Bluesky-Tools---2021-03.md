@@ -112,10 +112,15 @@ In the training workstation, clone the instrument package (for this training) fr
     cd ~/.ipython/profile_bluesky/startup
     git clone https://github.com/BCDA-APS/bluesky_instrument_training .
 
-Make a shortcut to the bash shell script starter:
+Make a shortcut to the bash shell script starter for bluesky sessions:
 
     cd ~/bin
     ln -s ~/.ipython/profile_bluesky/startup/blueskyStarter.sh ./blueskyClass.sh
+
+Make a shortcut to the bash shell script starter for the IOC VMs:
+
+    cd ~/bin
+    ln -s ~/.ipython/profile_bluesky/startup/iocStarter.sh ./iocClass.sh
 
 Install the databroker configuration for MongoDB:
 
