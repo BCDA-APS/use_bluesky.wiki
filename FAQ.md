@@ -24,4 +24,72 @@ the bluesky RunEngine provides a standard set of tools for managing the
 data acquisition workflow.  (In PyEpics, you would have to implement 
 these tools for yourself.  Your choices would optimize certain features 
 and probably complicate or eliminate other useful features the bluesky 
-RunEngine provides.)  
+RunEngine provides.)
+
+<details>
+
+The `ophyd` package has a means to connect with a single PV (as an
+`ophyd.EpicsSignal` object) or to group a set of PVs together into an
+`ophyd.Device`.  And Devices can contain Signals and Devices, which
+enables, for example, a single Device to describe the EPICS Area
+Detector Acquire button (`my_pilatus:cam1:Acquire` PV):  `adpilatus.cam.acquire`
+
+An EPICS motor record has lots of use fields: `.VAL` & `.RBV` come to mind
+first.  In ophyd, most of the useful fields are integrated into the
+ophyd.EpicsMotor Device.  `.VAL` maps to the `.user_setpoint` and `.RBV` maps
+to the `.user_readback`.  Other fields, such as `.DMOV`, `.STOP` and the soft
+limits, are mapped to attributes so the "motor" can be operated from the
+ophyd layer or from bluesky.
+
+```python
+In [4]: m1
+Out[4]: MyEpicsMotor(prefix='gpjemian:m1', name='m1', settle_time=0.0,
+timeout=None, read_attrs=['user_readback', 'user_setpoint'],
+configuration_attrs=['user_offset', 'user_offset_dir', 'velocity',
+'acceleration', 'motor_egu'])
+
+In [5]: m1.summary()
+data keys (* hints)
+-------------------
+*m1
+   m1_user_setpoint
+
+read attrs
+----------
+user_readback        EpicsSignalRO       ('m1')
+user_setpoint        EpicsSignal         ('m1_user_setpoint')
+
+config keys
+-----------
+m1_acceleration
+m1_motor_egu
+m1_user_offset
+m1_user_offset_dir
+m1_velocity
+
+configuration attrs
+-------------------
+user_offset          EpicsSignal         ('m1_user_offset')
+user_offset_dir      EpicsSignal         ('m1_user_offset_dir')
+velocity             EpicsSignal         ('m1_velocity')
+acceleration         EpicsSignal         ('m1_acceleration')
+motor_egu            EpicsSignal         ('m1_motor_egu')
+
+unused attrs
+------------
+offset_freeze_switch EpicsSignal         ('m1_offset_freeze_switch')
+set_use_switch       EpicsSignal         ('m1_set_use_switch')
+motor_is_moving      EpicsSignalRO       ('m1_motor_is_moving')
+motor_done_move      EpicsSignalRO       ('m1_motor_done_move')
+high_limit_switch    EpicsSignalRO       ('m1_high_limit_switch')
+low_limit_switch     EpicsSignalRO       ('m1_low_limit_switch')
+high_limit_travel    EpicsSignal         ('m1_high_limit_travel')
+low_limit_travel     EpicsSignal         ('m1_low_limit_travel')
+direction_of_travel  EpicsSignal         ('m1_direction_of_travel')
+motor_stop           EpicsSignal         ('m1_motor_stop')
+home_forward         EpicsSignal         ('m1_home_forward')
+home_reverse         EpicsSignal         ('m1_home_reverse')
+steps_per_revolution EpicsSignal         ('m1_steps_per_revolution')
+```
+
+</details>
