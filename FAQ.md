@@ -2,7 +2,11 @@
 
 **Q1**: What is the relationship between Bluesky and PyEpics? Is PyEpics underneath Bluesky? And do we need full blown Bluesky or can I just use PyEpics?
 
-**A1**:  The best entrypoint at the moment is probably the Bluesky [on-line tutorial](https://blueskyproject.io/bluesky/tutorial.html). There is not an FAQ, but it's a good note.  <font color="blue">This FAQ page was started in response to this question.</font>
+**A1**:  Bluesky talks with ophyd.  Ophyd talks with PyEpics for *all* EPICS PVs.  PyEpics uses *libca* and *libCom* (both from EPICS base) to communicate with IOCs using Channel Access.
+
+<details>
+
+The best entrypoint at the moment is probably the Bluesky [on-line tutorial](https://blueskyproject.io/bluesky/tutorial.html). There is not an FAQ, but it's a good note.  <font color="blue">This FAQ page was started in response to this question.</font>
 
 * The *Bluesky* Framework has component packages.
 
@@ -91,5 +95,8 @@ home_forward         EpicsSignal         ('m1_home_forward')
 home_reverse         EpicsSignal         ('m1_home_reverse')
 steps_per_revolution EpicsSignal         ('m1_steps_per_revolution')
 ```
+
+</details>
+
 
 </details>
