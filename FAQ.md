@@ -100,3 +100,7 @@ steps_per_revolution EpicsSignal         ('m1_steps_per_revolution')
 
 
 </details>
+
+**Q2**: Is there a Cheat Sheet of the basic commands?
+
+**A2**:  https://github.com/BCDA-APS/use_bluesky/blob/main/first_steps_guide.md
