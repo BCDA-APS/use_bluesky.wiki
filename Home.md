@@ -44,6 +44,7 @@ USAXS at 9-ID-C | usaxsserver.xray | (*) https://github.com/APS-USAXS/ipython-us
 
 beamline | ipython repo | docs
 -------- | ------------ | ----
+BMM | https://github.com/NSLS-II-BMM/profile_collection
 CHX | https://github.com/NSLS-II-CHX/ipython_ophyd
 CSX | https://github.com/NSLS-II-CSX/xf23id1_profiles
 CSX | https://github.com/NSLS-II-CSX/ipython_ophyd
