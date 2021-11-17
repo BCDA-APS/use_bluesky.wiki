@@ -27,6 +27,7 @@ deposition lab | |
 4-ID-Polar | s100idapps | https://github.com/APS-4ID-POLAR/ipython-polar
 6-BM-A | bach | https://github.com/APS-6BM-MPE/ipython-s6bm
 6-ID |  |
+6-ID-B | dbbluesky2 | https://github.com/APS-MM-Group/6idb-bluesky-instrument
 HT-HEDM at 6-ID-D | bach | (*) https://github.com/APS-HT-HEDM/ipython-ht-hedm
 8-ID | s8idapps | https://github.com/APS-8ID-DYS/ipython-8idiuser
 USAXS at 9-ID-C | usaxsserver.xray | (*) https://github.com/APS-USAXS/ipython-usaxs
