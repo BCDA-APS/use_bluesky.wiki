@@ -1,8 +1,10 @@
 # FAQ: Bluesky Frequently-Asked Questions for the APS
 
-**Q1**: What is the relationship between Bluesky and PyEpics? Is PyEpics underneath Bluesky? And do we need full blown Bluesky or can I just use PyEpics?
+## Q1: What is the relationship between Bluesky and PyEpics?
 
-**A1**:  Bluesky talks with ophyd.  Ophyd talks with PyEpics for *all* EPICS PVs.  PyEpics uses *libca* and *libCom* (both from EPICS base) to communicate with IOCs using Channel Access.
+> Is PyEpics underneath Bluesky? And do we need full blown Bluesky or can I just use PyEpics?
+
+Bluesky talks with ophyd.  Ophyd talks with PyEpics for *all* EPICS PVs.  PyEpics uses *libca* and *libCom* (both from EPICS base) to communicate with IOCs using Channel Access.
 
 <details>
 
@@ -101,6 +103,15 @@ steps_per_revolution EpicsSignal         ('m1_steps_per_revolution')
 
 </details>
 
-**Q2**: Is there a Cheat Sheet of the basic commands?
+## Q2: Is there a Cheat Sheet of the basic commands?
 
-**A2**:  https://github.com/BCDA-APS/use_bluesky/blob/main/first_steps_guide.md
+https://github.com/BCDA-APS/use_bluesky/blob/main/first_steps_guide.md
+
+
+## Q3: How would I move a motor `m1` in blueSky?
+
+> I found the `RE(scan())` command, I don’t think that’s what I want.
+
+In a plan, `yield from bps.mv(m1, 1.234)`.  On the command line, either with the *RunEngine*: `RE(bps.mv(m1, 1.234)` or with the raw ophyd interface: `m1move(1.234)`
+
+
