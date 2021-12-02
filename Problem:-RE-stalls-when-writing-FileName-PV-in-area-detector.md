@@ -12,7 +12,23 @@ The user must type `^C^C` to stop the `RE` and get a command prompt.  Then, usua
 
 Every command after this *event* will see the same message reported to the console.
 
-## EPICS
+CONTENTS
+
+- [Problem: RE stalls when writing FileName PV in area detector](#problem-re-stalls-when-writing-filename-pv-in-area-detector)
+  - [Remedy](#remedy)
+  - [Details](#details)
+    - [EPICS](#epics)
+    - [ophyd](#ophyd)
+    - [bluesky](#bluesky)
+    - [Software Versions](#software-versions)
+
+## Remedy
+
+Use the `string=True` kwarg when creating an `EpicsSignalBase` (subclass) that connects with a waveform string PV.
+
+## Details
+
+### EPICS
 
 EPICS area detector uses many waveform string PVs to allow text with len() > 40 characters.  One example is the HDF File Writing Plugin `FileName` PV which is a waveform of 256 characters.  Here is a local instance with an empty string value:
 
@@ -28,7 +44,7 @@ The `caget` command has a `-S` option to render this PV value as a string:
 ad:HDF1:FileName 
 ```
 
-## ophyd
+### ophyd
 
 In ophyd, we see the same:
 
@@ -91,7 +107,7 @@ So, no problem from the ophyd layer, yet the error report comes from this layer:
   ret = (a == b)
 ```
 
-## bluesky
+### bluesky
 
 Pivot now to that same `.put()` operation using the bluesky.RunEngine, using `bps.mv()`:
 
@@ -130,13 +146,13 @@ In [6]: RE(bps.mv(ad_filename, filename))
 
 At this point, `RE` has not returned and is stuck with a failed comparison.
 
-## Remedy
+### Software Versions
 
-Use the `string=True` kwarg when creating an `EpicsSignalBase` (subclass) that connects with a waveform string PV.
-
-## Software Versions
+This article was developed using these package versions:
 
 package | version
 --- | ---
 bluesky | 1.8.1
+epics | 3.5.0
 ophyd | 1.6.3
+python | 3.9.7
