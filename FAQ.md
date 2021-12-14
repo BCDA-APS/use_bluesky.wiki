@@ -7,6 +7,7 @@ Contents
   - [Q2: Is there a Cheat Sheet of the basic commands?](#q2-is-there-a-cheat-sheet-of-the-basic-commands)
   - [Q3: How would I move a motor `m1` in blueSky?](#q3-how-would-i-move-a-motor-m1-in-bluesky)
   - [Q4: What Python packages (and/or modules) are used?  Where are they on the `DSERV` or `/APSshare` file server?](#q4-what-python-packages-andor-modules-are-used--where-are-they-on-the-dserv-or-apsshare-file-server)
+  - [Q5: How to learn Bluesky?](#q5-how-to-learn-bluesky)
 
 ## Q1: What is the relationship between Bluesky and PyEpics?
 
@@ -140,3 +141,22 @@ Users are encouraged to create and use [custom](https://docs.conda.io/projects/c
 At least 1-4 have `pip` available.  Run `pip list` from any of these to get the package list known to pip.
 
 The use of conda environments to control the packages to be used is *strongly encouraged*.  These environments may be created easily from a YAML file (such as this [example to install Bluesky packages](https://github.com/BCDA-APS/use_bluesky/blob/main/install/environment_2022_1.yml)).  Use Miniconda as the base environment.  Line 4 of that file contains a command to create the environment, given the YAML file.  Before you run line 4, activate a base environment from a bash shell, such as `source /APSshare/miniconda/bin/activate`, download the raw YAML file from GitHub, then execute the commands in the comment on line 4 of that file.
+
+## Q5: How to learn Bluesky?
+
+Various training resources are available online:
+
+- [APS Bluesky 101](https://github.com/BCDA-APS/bluesky_training/blob/main/APS_Bluesky_101.md) introductory course
+- [other training references](https://github.com/BCDA-APS/bluesky_training/blob/main/README.md#references)
+- [Training materials](https://github.com/BCDA-APS/bluesky_training#readmemd)
+- [Try Bluesky](https://try.nsls2.bnl.gov/) live notebooks online
+- [Virtual Machine](https://github.com/BCDA-APS/epics-bluesky-vm/blob/main/install_vm.md) Complete software stack running as Linux workstation virtual machine.
+
+Documentation of various library packages is also available
+
+- [apstools](https://BCDA-APS.github.io/apstools) APS-specific  package documentation
+- [Bluesky](https://blueskyproject.io/) home page for the Bluesky framework
+- [bluesky](https://blueskyproject.io/bluesky) package documentation (measurement orchestration)
+- [databroker](https://blueskyproject.io/databroker) package documentation (experiment data)
+- [hklpy](https://blueskyproject.io/hklpy) package documentation (diffractometer)
+- [ophyd](https://blueskyproject.io/ophyd) package documentation (hardware abstraction)
