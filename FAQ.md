@@ -114,4 +114,21 @@ https://github.com/BCDA-APS/use_bluesky/blob/main/first_steps_guide.md
 
 In a plan, `yield from bps.mv(m1, 1.234)`.  On the command line, either with the *RunEngine*: `RE(bps.mv(m1, 1.234)` or with the raw ophyd interface: `m1move(1.234)`
 
+## Q4: What Python packages (and/or modules) are used?  Where are they on the `DSERV` or `/APSshare` file server?
 
+BCDA provides several (?perhaps 7 or 8?) versions of Python on `/APSshare` for linux operating systems.  None of these are updated during operations periods unless absolutely necessary.
+
+1. Miniconda (`/APSshare/miniconda`) : x86, 64-bit, Python v3, standard library, and conda, use this as the `base` environment for most cases
+2. Anaconda (`/APSshare/anaconda3` & `/APSshare/anaconda`, both `x86_64` & `x86`) : Miniconda (Python3 and 2, respectively) plus a lot pf packages
+3. Bluesky (`/APSshare/anaconda3/Bluesky`) : basic bluesky support
+4. EPD (`/APSshare/epd`) : legacy Python2 support, maintenance ended ca. 2012, do not use for new projects
+5. Python (? `/APSshare/bin/python` ?) : legacy support, maintenance ended before 2006, do not use for new projects
+
+Users are encouraged to create and use [custom conda](https://docs.conda.io/projects/conda/en/latest/user-guide/tasks/manage-environments.html) [environments](https://towardsdatascience.com/a-guide-to-conda-environments-bc6180fc533) (with 1-3 above) so they have some control over the package versions they use.  First, activate the `base` conda environment for the distribution from a `/bin/bash` shell: `source ${DIST}/bin/activate` (example: `DIST=/APSshare/anaconda3/x86_64`).
+
+- `conda list` : get the list of packages known to conda
+- `conda list -r` : get the installation history of these packages
+
+At least 1-4 have `pip` available.  Run `pip list` from any of these to get the package list known to pip.
+
+The use of conda environments to control the packages to be used is *strongly encouraged*.  These environments may be created easily from a YAML file (such as this [example to install Bluesky packages](https://github.com/BCDA-APS/use_bluesky/blob/main/install/environment_2022_1.yml)).  Use Miniconda as the base environment.  Line 4 of that file contains a command to create the environment, given the YAML file.  Before you run line 4, activate a base environment from a bash shell, such as `source /APSshare/miniconda/bin/activate`, download the raw YAML file from GitHub, then execute the commands in the comment on line 4 of that file.
