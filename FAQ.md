@@ -147,8 +147,8 @@ The use of conda environments to control the packages to be used is *strongly en
 Various training resources are available online:
 
 - [APS Bluesky 101](https://github.com/BCDA-APS/bluesky_training/blob/main/APS_Bluesky_101.md) introductory course
-- [other training references](https://github.com/BCDA-APS/bluesky_training/blob/main/README.md#references)
-- [Training materials](https://github.com/BCDA-APS/bluesky_training#readmemd)
+- [APS-specific Training materials](https://github.com/BCDA-APS/bluesky_training#readmemd)
+- [other training references for APS](https://github.com/BCDA-APS/bluesky_training/blob/main/README.md#references)
 - [Try Bluesky](https://try.nsls2.bnl.gov/) live notebooks online
 - [Virtual Machine](https://github.com/BCDA-APS/epics-bluesky-vm/blob/main/install_vm.md) Complete software stack running as Linux workstation virtual machine.
 
