@@ -125,7 +125,7 @@ In a plan, `yield from bps.mv(m1, 1.234)`.  On the command line, either with the
 
 ## Q4: What Python packages (and/or modules) are used?  Where are they on the `DSERV` or `/APSshare` file server?
 
-BCDA provides several (?perhaps 7 or 8?) versions of Python on `/APSshare` for linux operating systems.  None of these are updated during operations periods unless absolutely necessary.  Look for the HISTORY file for a manual log of the installation/maintenance steps.
+BCDA provides several (?perhaps 7 or 8?) versions of Python on `/APSshare` for linux operating systems.  None of these are updated during operations periods unless absolutely necessary.  Look for the `HISTORY.txt` file for a manual log of the installation/maintenance steps.
 
 1. [Miniconda](https://docs.conda.io/en/latest/miniconda.html) (`/APSshare/miniconda`) : x86, 64-bit, Python v3, standard library, and conda, use this as the `base` environment for most custom conda environments
 2. [Anaconda](https://www.anaconda.com/) (`/APSshare/anaconda3` & `/APSshare/anaconda`, both `x86_64` & `x86`) : Miniconda (Python3 and 2, respectively) plus a lot pf packages, good for general Python use
