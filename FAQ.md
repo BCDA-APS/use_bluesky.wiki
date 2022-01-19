@@ -178,3 +178,11 @@ The usual approach to inspection of a long error dump (looking for what and why 
 
 1. Read the error _message_ (in the last line or two of the error output). `ValueError`, `TypeError`, `KeyError`, or some such.
 2. Scroll back from the end of the error output, looking for the last time _your_ code was mentioned.  Assuming that it was your own code that triggered the problem, this would likely be the line that triggered the error.  Or the call before it.
+
+On the ipython session command line: `%xmode Minimal` is about the least we can get.  You can get this feature automatically set by adding a line such as
+
+```python
+get_ipython().run_line_magic('xmode', 'Minimal')
+```
+
+into one of your startup files.  The `get_ipython()` function is already imported when you are using a `ipython` (or Jupyter) session.  It will error for non-ipython sessions (which is good since it does nothing outside of ipython).
