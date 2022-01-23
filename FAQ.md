@@ -185,7 +185,7 @@ The usual approach to inspection of a long error dump (looking for what and why 
 
 </details>
 
-On the ipython session command line: `%xmode Minimal` is about the least we can get.  You can get this feature automatically set by adding a line such as
+On the ipython session command line: `%xmode Minimal` is about the least we can get.  (Valid modes: Plain, Context, Verbose, and Minimal.)  You can get this feature automatically set by adding a line such as
 
 ```python
 get_ipython().run_line_magic('xmode', 'Minimal')
