@@ -166,11 +166,15 @@ Documentation of various library packages is also available
 
 > When running a plan with the bluesky RunEngine (such as `RE(some_plan_with_many_custom_steps())`), if an error occurs, the error dump is quite long.  Can it be shorter?
 
+<details>
+
 There is a mechanism in ipython to make error dumps brief: `%xmode`, as described:
 
 - https://ipythonbook.com/magic/xmode.html
 - https://jakevdp.github.io/PythonDataScienceHandbook/01.06-errors-and-debugging.html
 - https://ipython.readthedocs.io/en/stable/interactive/magics.html?highlight=xmode#magic-xmode
+
+Refer to this [`apstools` issue](https://github.com/BCDA-APS/apstools/issues/304) for a detailed commentary and comparison.
 
 There have been [both requests & efforts](https://github.com/bluesky/bluesky/issues?q=is%3Aissue+is%3Aopen+traceback+) in bluesky to make the _tracebacks_ more brief and to the point.  [One](https://vorpus.org/blog/beautiful-tracebacks-in-trio-v070/) of the suggestions for improvement would still require major refactoring of the bluesky and possibly ophyd code, so that has not yet been scheduled for implementation.  If it was easy, it would have been implemented by now.
 
@@ -178,6 +182,8 @@ The usual approach to inspection of a long error dump (looking for what and why 
 
 1. Read the error _message_ (in the last line or two of the error output). `ValueError`, `TypeError`, `KeyError`, or some such.
 2. Scroll back from the end of the error output, looking for the last time _your_ code was mentioned.  Assuming that it was your own code that triggered the problem, this would likely be the line that triggered the error.  Or the call before it.
+
+</details>
 
 On the ipython session command line: `%xmode Minimal` is about the least we can get.  You can get this feature automatically set by adding a line such as
 
