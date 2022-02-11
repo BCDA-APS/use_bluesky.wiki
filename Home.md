@@ -18,8 +18,7 @@ mongodb port: 27017
 
 facility | db host | instrument configuration on GitHub
 ---- | ---- | ----
-bcda | otz (also wow) | https://github.com/BCDA-APS/use_bluesky
-deposition lab | |
+training | local files | https://github.com/BCDA-APS/bluesky_training
 1-BM | dbbluesky1 | https://github.com/APS-1BM-OPT
 1-ID-E | dbbluesky1 | https://github.com/APS-1ID-MPE/ipython-s1id
 2-BM | -- | https://github.com/APS-2BM-MIC/ipython-user2bmb
@@ -45,6 +44,7 @@ deposition lab | |
 33-ID-D | dbbluesky2 | https://github.com/APS-33IDD-SSM/33idd-bluesky-instrument
 34-ID-C | dbbluesky2 |
 Deposition Lab| dbbluesky1 | (***) https://git.aps.anl.gov/opt/mds
+bcda | otz (also wow) | https://github.com/BCDA-APS/use_bluesky
 
 * (*) naming variant since this instrument has moved to several beam lines
 * (**) needs to migrate to one of the dbblueskyN servers
