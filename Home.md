@@ -18,7 +18,7 @@ mongodb port: 27017
 
 facility | db host | instrument configuration on GitHub
 ---- | ---- | ----
-training | local files | https://github.com/BCDA-APS/bluesky_training
+training | local files | https://github.com/BCDA-APS/bluesky_training/tree/main/bluesky
 1-BM | dbbluesky1 | https://github.com/APS-1BM-OPT
 1-ID-E | dbbluesky1 | https://github.com/APS-1ID-MPE/ipython-s1id
 2-BM | -- | https://github.com/APS-2BM-MIC/ipython-user2bmb
