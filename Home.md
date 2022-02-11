@@ -16,7 +16,7 @@ Welcome to the use_bluesky wiki!
 
 mongodb port: 27017
 
-facility | db host | URL for GitHub organization
+facility | db host | instrument configuration on GitHub
 ---- | ---- | ----
 bcda | otz (also wow) | https://github.com/BCDA-APS/use_bluesky
 deposition lab | |
@@ -37,6 +37,7 @@ USAXS at 9-ID-C | usaxsserver.xray | (*) https://github.com/APS-USAXS/ipython-us
 29-ID | groggy.xray | https://github.com/APS-29ID-IEX/ipython-29id
 30-ID | s100idapps | https://github.com/APS-30ID-IXN/ipython-ixs
 32-ID-C | 32idcws.xray  | https://github.com/APS-32IDC-MIC/ipython-32idc
+33-ID-D | dbbluesky2 | https://github.com/APS-33IDD-SSM/33idd-bluesky-instrument
 34-ID-E | |
 
 * naming variant since this instrument has moved to several beam lines
