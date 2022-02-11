@@ -20,27 +20,35 @@ facility | db host | instrument configuration on GitHub
 ---- | ---- | ----
 bcda | otz (also wow) | https://github.com/BCDA-APS/use_bluesky
 deposition lab | |
-1-BM | | https://github.com/APS-1BM-OPT
-1-ID | bach | https://github.com/APS-1ID-MPE/ipython-s1id
-2-BM | arcturus.xray | https://github.com/APS-2BM-MIC/ipython-user2bmb
-3-ID | otz (then s3idapps) | https://github.com/APS-3ID-IXN/ipython-s3blue
+1-BM | dbbluesky1 | https://github.com/APS-1BM-OPT
+1-ID-E | dbbluesky1 | https://github.com/APS-1ID-MPE/ipython-s1id
+2-BM | -- | https://github.com/APS-2BM-MIC/ipython-user2bmb
+2-ID-D | dbbluesky2 | https://github.com/APS-2BM-MIC/ipython-user2bmb
+3-ID-B | dbbluesky1 | https://github.com/APS-3ID-IXN/ipython-s3blue
+3-ID-C | dbbluesky1 | 
 4-ID-Polar | s100idapps | https://github.com/APS-4ID-POLAR/ipython-polar
-6-BM-A | bach | https://github.com/APS-6BM-MPE/ipython-s6bm
-6-ID |  |
+6-BM-A | dbbluesky1 | https://github.com/APS-6BM-MPE/ipython-s6bm
 6-ID-B | dbbluesky2 | https://github.com/APS-MM-Group/6idb-bluesky-instrument
-HT-HEDM at 6-ID-D | bach | (*) https://github.com/APS-HT-HEDM/ipython-ht-hedm
-8-ID | s8idapps | https://github.com/APS-8ID-DYS/ipython-8idiuser
-USAXS at 9-ID-C | usaxsserver.xray | (*) https://github.com/APS-USAXS/ipython-usaxs
-12-ID-B | eggplant.xray | https://github.com/APS-12IDB-GISAXS/ipython-s12idb
-16-ID-D | s100idapps | 
-16-ID lauetest | s100idapps | 
-29-ID | groggy.xray | https://github.com/APS-29ID-IEX/ipython-29id
-30-ID | s100idapps | https://github.com/APS-30ID-IXN/ipython-ixs
-32-ID-C | 32idcws.xray  | https://github.com/APS-32IDC-MIC/ipython-32idc
+6-ID-D | dbbluesky1 | (*) https://github.com/APS-HT-HEDM/ipython-ht-hedm
+8-ID | dbbluesky3 | https://github.com/APS-8ID-DYS/ipython-8idiuser
+9-BM | dbbluesky2 |
+9-ID-C USAXS | dbbluesky1 | (*) https://github.com/APS-USAXS/ipython-usaxs
+11-BM-B | dbbluesky2 |
+12-ID-B | -- | https://github.com/APS-12IDB-GISAXS/ipython-s12idb
+16-ID-D | s100idapps (**) | 
+16-ID lauetest | s100idapps (**) | 
+17-BM | dbbluesky2 |
+29-ID-D | dbbluesky1 | https://github.com/APS-29ID-IEX/ipython-29id
+30-ID HERIX | dbbluesky1 | https://github.com/APS-30ID-IXN/ipython-ixs
+30-ID NRS| dbbluesky1 | 
+32-ID-C | -- | https://github.com/APS-32IDC-MIC/ipython-32idc
 33-ID-D | dbbluesky2 | https://github.com/APS-33IDD-SSM/33idd-bluesky-instrument
-34-ID-E | |
+34-ID-C | dbbluesky2 |
+Deposition Lab| dbbluesky1 | (***) https://git.aps.anl.gov/opt/mds
 
-* naming variant since this instrument has moved to several beam lines
+* (*) naming variant since this instrument has moved to several beam lines
+* (**) needs to migrate to one of the dbblueskyN servers
+* (***) private server
 
 ### NSLS-II beam line ipython configurations
 
