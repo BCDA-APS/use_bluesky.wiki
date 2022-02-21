@@ -30,13 +30,13 @@ training | local files | https://github.com/BCDA-APS/bluesky_training/tree/main/
 6-ID-B | dbbluesky2 | https://github.com/APS-MM-Group/6idb-bluesky-instrument
 6-ID-D | dbbluesky1 | (*) https://github.com/APS-HT-HEDM/ipython-ht-hedm
 8-ID | dbbluesky3 | https://github.com/APS-8ID-DYS/ipython-8idiuser
-9-BM | dbbluesky2 |
+9-BM | dbbluesky2 | https://github.com/APS-9BM-XAFS
 9-ID-C USAXS | dbbluesky1 | (*) https://github.com/APS-USAXS/ipython-usaxs
 11-BM-B | dbbluesky2 |
 12-ID-B | -- | https://github.com/APS-12IDB-GISAXS/ipython-s12idb
 16-ID-D | s100idapps (**) | 
 16-ID lauetest | s100idapps (**) | 
-17-BM | dbbluesky2 | https://github.com/APS-9BM-XAFS 
+17-BM | dbbluesky2 |  
 29-ID-D | dbbluesky1 | https://github.com/APS-29ID-IEX/ipython-29id
 30-ID HERIX | dbbluesky1 | https://github.com/APS-30ID-IXN/ipython-ixs
 30-ID NRS| dbbluesky1 | 
