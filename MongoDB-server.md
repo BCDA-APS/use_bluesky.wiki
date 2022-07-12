@@ -15,15 +15,15 @@ For Linux OS using a Debian (or derivative such as Ubuntu or Linux Mint) distrib
 * PRETTY_NAME="Ubuntu 19.10"
 * VERSION_ID="19.10"
 
-
-https://docs.mongodb.com/manual/tutorial/install-mongodb-on-ubuntu/
+See instructions here for most recent version:
+https://www.mongodb.com/docs/manual/tutorial/install-mongodb-on-ubuntu/#install-mongodb-community-edition
 
 * execute all commands as root
 * assume mongodb not installed
 
 ```
-wget -qO - https://www.mongodb.org/static/pgp/server-4.2.asc | sudo apt-key add -
-echo "deb [ arch=amd64,arm64 ] https://repo.mongodb.org/apt/ubuntu bionic/mongodb-org/4.2 multiverse" | sudo tee /etc/apt/sources.list.d/mongodb-org-4.2.list
+wget -qO - https://www.mongodb.org/static/pgp/server-5.0.asc | sudo apt-key add -
+echo "deb [ arch=amd64,arm64 ] https://repo.mongodb.org/apt/ubuntu focal/mongodb-org/5.0 multiverse" | sudo tee /etc/apt/sources.list.d/mongodb-org-5.0.list
 apt-get update
 apt-get install -y mongodb-org
 systemctl start mongod
