@@ -2,9 +2,7 @@
 
 ## APS (RedHat)
 
-For the MongoDB server at APS beam lines, use `s100apps.xray.aps.anl.gov`.  
-
-Soon to be replaced by `dbbluesky1`, `dbbluesky2`, ...
+For the MongoDB server at APS beam lines, use `dbbluesky1`, `dbbluesky2`, ... (Contact the BCDA group for an assignment.)
 
 ## Debian (Ubuntu, Linux Mint, ...)
 
